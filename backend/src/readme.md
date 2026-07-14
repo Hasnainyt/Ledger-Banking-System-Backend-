@@ -810,3 +810,25 @@ Added checks so only ACTIVE accounts can perform transactions.
 ## 👨‍💻 Author
 
 Built as a learning project to understand backend system design, secure API development, and ledger-based financial architectures.
+
+MIT License © 2026 Hasnain Raza
+
+This project is licensed under the MIT License. You are free to use, modify, and distribute this software with proper attribution. See the LICENSE file for details.
+
+## ⚙️ Environment Variables
+
+Create a `.env` file in the project root and configure the following variables:
+
+```env
+PORT=3000
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+EMAIL_USER=your_email@example.com
+CLIENT_ID=""
+CLIEND_SECRET=""
+REFRESH_TOKEN=""
+```
+
+A sample configuration is provided in `.env.example`.
+
+> **Note:** Never commit your actual `.env` file to version control. Keep it listed in `.gitignore`.
